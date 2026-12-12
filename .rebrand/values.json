@@ -1,0 +1,9 @@
+{
+  "reponame": "cloudflare-only-saas",
+  "productname": "Cloudflare Only Saas",
+  "productdomain": "",
+  "subdomain": "nexo-7be",
+  "orunWorkspace": "org_ef8828d55311434990642f74f3d2eb01",
+  "githuborg": "pullely",
+  "epicSlug": "infra-baselining-cloudflare-only-saas"
+}
